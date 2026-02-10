@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn==0.27.1
+pytesseract==0.3.10
+python-multipart==0.0.6
+pillow==10.2.0
+pandas==2.1.4
+numpy==1.26.4
+gTTS==2.5.1
+langchain==0.2.16
+faiss-cpu==1.13.0
+pip install python-jose[cryptography]
+pip install pdf2image
+pip install fastapi uvicorn openai python-dotenv
+pip install transformers
+pip install sentence-transformers   
+

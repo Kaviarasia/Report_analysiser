@@ -1,0 +1,431 @@
+/* base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Inter",
+    "Segoe UI", sans-serif;
+  background: #f3f4f8;
+  color: #0f172a;
+}
+
+/* page shell */
+.gpt-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* top header */
+.gpt-topbar {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1.1rem 2.2rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+  backdrop-filter: blur(12px);
+  background: rgba(248, 250, 252, 0.92);
+}
+
+.gpt-logo-img {
+  height: 40px;
+  width: auto;
+  border-radius: 999px;
+}
+
+.gpt-topbar-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.gpt-topbar-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.gpt-topbar-subtitle {
+  font-size: 0.9rem;
+  color: #5e8bed;
+}
+
+/* single central card layout */
+.gpt-main-single {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1.5rem 2.6rem;
+}
+
+.gpt-panel {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 18px 60px rgba(15, 23, 42, 0.07);
+  padding: 1.7rem 1.9rem;
+}
+
+.gpt-panel-full {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* unified GPT‑style bar */
+.gpt-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.65rem 0.8rem 0.65rem 0.9rem;
+  border-radius: 999px;
+  background: #f3f4f8;
+  box-shadow: 0 10px 35px rgba(148, 163, 184, 0.45);
+  margin-bottom: 1rem;
+}
+
+.gpt-upload-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: none;
+  background: #0f172a;
+  color: #e5f3ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.gpt-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.98rem;
+  color: #111827;
+}
+
+.gpt-search-input:disabled {
+  color: #9ca3af;
+}
+
+.gpt-primary-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem;
+  font-size: 0.98rem;
+  color: #f9fafb;
+  background: linear-gradient(90deg, #3b82f6 0%, #22c55e 100%);
+  cursor: pointer;
+  box-shadow: 0 10px 35px rgba(37, 99, 235, 0.42);
+  transition: filter 0.12s ease, transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.gpt-primary-btn:hover:not(:disabled) {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 45px rgba(37, 99, 235, 0.55);
+}
+
+.gpt-primary-btn:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.gpt-search-btn {
+  padding-inline: 1.6rem;
+}
+
+/* file hint */
+.gpt-file-hint {
+  margin-top: 0.4rem;
+  font-size: 0.88rem;
+  color: #6b7280;
+}
+
+/* alert */
+.gpt-alert {
+  margin-top: 0.8rem;
+  border-radius: 0.9rem;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.92rem;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+/* summary card */
+.gpt-summary-card {
+  margin-top: 1.2rem;
+  border-radius: 1.2rem;
+  background: #f9fafb;
+  padding: 1.2rem 1.25rem;
+  border: 1px solid rgba(209, 213, 219, 0.8);
+}
+
+.gpt-summary-section + .gpt-summary-section {
+  margin-top: 1rem;
+}
+
+.gpt-summary-section h3 {
+  font-size: 0.98rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+  margin-bottom: 0.35rem;
+}
+
+.gpt-summary-section p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: #111827;
+}
+
+.gpt-pre {
+  margin: 0;
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.75rem;
+  background: #e5e7eb;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.88rem;
+  max-height: 200px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+
+.gpt-tips-text {
+  white-space: pre-wrap;
+}
+
+/* audio card */
+.gpt-audio-card {
+  margin-top: 1.2rem;
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  background: #ecfeff;
+  border: 1px solid #7dd3fc;
+}
+
+.gpt-audio-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0369a1;
+  margin-bottom: 0.5rem;
+}
+
+.gpt-audio-player {
+  width: 100%;
+}
+
+/* history and answers */
+.gpt-history {
+  margin-top: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.gpt-history h4 {
+  margin: 0.8rem 0 0.3rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+}
+
+.gpt-answer {
+  border-radius: 1rem;
+  background: #f9fafb;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(209, 213, 219, 0.9);
+  font-size: 0.95rem;
+}
+
+.gpt-answer-latest {
+  margin-top: 1rem;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .gpt-topbar {
+    padding: 0.9rem 1.2rem;
+  }
+
+  .gpt-main-single {
+    padding: 1.4rem 1rem 2rem;
+  }
+
+  .gpt-panel {
+    padding: 1.4rem 1.3rem;
+  }
+}
+.gpt-report-chip {
+  margin-left: 0.4rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.gpt-report-chip-active {
+  background: #e0f2fe;
+  border-color: #3b82f6;
+}
+
+.gpt-shell {
+  display: flex;
+  height: 100vh;
+  background: #f5f7fb;
+}
+
+/* thin vertical bar on extreme left */
+.gpt-iconbar {
+  width: 64px;
+  background: #f7f7f3;
+  border-right: 1px solid #e1e1dd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.gpt-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: none;
+  margin: 6px 0;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.gpt-icon-btn.gpt-icon-bottom {
+  margin-top: auto; /* push to bottom */
+}
+
+/* area that contains your header, sidebar and main chat */
+.gpt-app-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* header stays full‑width inside app area */
+.gpt-topbar {
+  height: 72px;
+  padding: 12px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+}
+
+/* main splits into sidebar (chat list) and main panel */
+.gpt-main-with-sidebar {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* chat list column (your New chat + history) */
+.gpt-sidebar {
+  width: 260px;
+  background: #fafafa;
+  border-right: 1px solid #e5e7eb;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.gpt-new-chat-btn {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid #d4d4d8;
+  background: #fff;
+  text-align: left;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.gpt-sidebar-chats {
+  margin-top: 12px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.gpt-sidebar-chat {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.gpt-sidebar-chat-active {
+  background: #e3ecff;
+}
+
+/* main chat panel you already had */
+.gpt-panel.gpt-panel-full {
+  flex: 1;
+  padding: 20px 20px;
+  overflow-y: auto;
+  background: #f5f7fb;
+}
+.gpt-upload-wrapper {
+  position: relative;
+  display: inline-block;
+}
+/* Dropdown menu under + */
+.gpt-mode-menu {
+  position: absolute;
+  top: 115%;
+  left: 0;
+  min-width: 220px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18);
+  padding: 4px 0;
+  z-index: 30;
+}
+
+/* Individual menu items */
+.gpt-mode-menu button {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 13px;
+  color: #111827;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gpt-mode-menu button:hover {
+  background: #f3f4f6;
+}
+
+/* Optional: subtle label style if you add any headings in menu */
+.gpt-mode-menu-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+  padding: 4px 12px;
+}
